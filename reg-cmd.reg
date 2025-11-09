@@ -1,0 +1,19 @@
+Windows Registry Editor Version 5.00
+
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\OpenCmdHere]
+@="Run CMD here"
+"Icon"="cmd.exe"
+"Position"="Bottom"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\OpenCmdHere\command]
+@="cmd.exe /s /k pushd \"%V\""
+
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\OpenCmdHereAdmin]
+@="Run CMD here as Admin"
+"Icon"="cmd.exe"
+"Position"="Bottom"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\OpenCmdHereAdmin\command]
+@="powershell -Command \"Start-Process cmd -ArgumentList '/s,/k,pushd,%V' -Verb RunAs\""
